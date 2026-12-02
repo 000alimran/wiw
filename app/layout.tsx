@@ -30,6 +30,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  other: {
+    "facebook-domain-verification": "ediohs38cikyrsr4dfo75tv3b7ppt2",
+  },
 };
 
 export const viewport: Viewport = {
