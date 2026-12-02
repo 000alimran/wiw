@@ -25,6 +25,63 @@ const anthropicSources = [
 
 export const breakdowns: Breakdown[] = [
   {
+    slug: "warren-buffett-secret-was-time",
+    title: "Warren Buffett (1930–2026): his skill was investing. His secret was time.",
+    company: "Berkshire Hathaway",
+    date: "2026-12-02",
+    dek: "Warren Buffett died on December 1, 2026, at 96. The most useful number from his life is not his fortune. It is how long he kept compounding it.",
+    keyNumbers: [
+      { label: "His first stock, at age 11 (1942)", value: "$114.75" },
+      { label: "His Omaha house, bought in 1958", value: "$31,500" },
+      { label: "Berkshire vs S&P 500, a year, 1965–2025", value: "19.7% vs 10.5%" },
+      { label: "Of his $84.5B (2020) earned after 65", value: "$81.5B" },
+    ],
+    sections: [
+      {
+        heading: "Short answer",
+        body: [
+          "Buffett was an exceptional investor, but the reason his fortune became so large is that he kept compounding it for more than 80 years. In Morgan Housel's numbers from The Psychology of Money, $81.5 billion of Buffett's $84.5 billion net worth at the time came after his 65th birthday.",
+        ],
+      },
+      {
+        heading: "A modest start",
+        body: [
+          "Buffett bought his first stock at 11. In 1958 he bought a house in Omaha for $31,500, which he later called his first and only home, and he lived there until his death.",
+          "In 1965 he took control of Berkshire Hathaway, then a struggling New England textile mill. He turned it into a conglomerate worth about $1 trillion.",
+        ],
+      },
+      {
+        heading: "What compounding did",
+        body: [
+          "From 1965 to 2025, Berkshire's market value per share grew by 19.7% a year, against 10.5% for the S&P 500 with dividends, according to the company's own shareholder letter. Roughly double the rate, for 60 years, is how $100 becomes millions instead of thousands.",
+          "The rate matters. The length matters more. Had Buffett stopped at 65, almost all of the fortune people know him for would never have existed.",
+        ],
+      },
+      {
+        heading: "His advice for most people",
+        body: [
+          "Buffett did not tell ordinary investors to copy him. For most people, he repeatedly said, a low-cost index fund that owns the whole market is the sensible way to own stocks, held for a long time and left alone.",
+        ],
+      },
+      {
+        heading: "Where the money goes",
+        body: [
+          "Buffett pledged to give away more than 99% of his wealth, much of it through the Gates Foundation and his family's foundations. He kept the house, the habits and the long horizon.",
+        ],
+      },
+    ],
+    takeaway: "Which Buffett habit would you keep: start early, keep one home, use index funds, or give it away? This is education, not financial advice.",
+    chart: { title: "Average yearly gain, 1965–2025", note: "Berkshire per-share market value vs S&P 500 with dividends.", bars: [{ label: "Berkshire Hathaway", value: 19.7, display: "19.7%", tone: "good" }, { label: "S&P 500", value: 10.5, display: "10.5%", tone: "mut" }] },
+    sources: [
+      { title: "Warren Buffett, legendary investor and philanthropist, dies at 96 — ABC News", url: "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758" },
+      { title: "Warren Buffett, 'The Rock Star of Capitalism,' dies — TIME", url: "https://time.com/article/2026/12/02/warren-buffett-dies/" },
+      { title: "Buffett bought his first stock at 11 — WOWT", url: "https://www.wowt.com/2026/12/01/warren-buffett-longtime-berkshire-hathaway-chairman-ceo-dies/" },
+      { title: "Buffett's 'first and only home', bought in 1958 — Yahoo Finance", url: "https://finance.yahoo.com/news/billionaire-warren-buffett-made-killing-110000276.html" },
+      { title: "Berkshire 19.7% vs S&P 500 10.5%, 1965–2025 — The Motley Fool", url: "https://www.fool.com/investing/2026/01/09/warren-buffett-stock-99-outperformed-sp-500-1965/" },
+      { title: "How Warren Buffett amassed his fortune (Psychology of Money excerpt) — Morgan Housel", url: "https://csq.com/2020/08/how-warren-buffet-amassed-his-fortune/" },
+    ],
+  },
+  {
     slug: "five-animals-five-money-habits",
     title: "Five animals, five money habits. One of them is a myth.",
     company: "Money habits",
