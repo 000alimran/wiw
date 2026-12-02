@@ -11,6 +11,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { breakdowns, getBreakdown } from "@/lib/breakdowns";
+import LeadMagnetCard from "@/components/LeadMagnetCard";
+import { leadMagnetFor } from "@/lib/leadMagnets";
 
 export function generateStaticParams() {
   return breakdowns.map((b) => ({ slug: b.slug }));
@@ -38,6 +40,7 @@ export default async function BreakdownPage({ params }: { params: Promise<{ slug
   const { slug } = await params;
   const b = getBreakdown(slug);
   if (!b) notFound();
+  const magnet = leadMagnetFor(b.slug);
   const url = `${SITE_URL}/breakdowns/${b.slug}`;
 
   const ld: Record<string, unknown>[] = [
@@ -115,6 +118,8 @@ export default async function BreakdownPage({ params }: { params: Promise<{ slug
               <p className="mt-2 text-lg font-medium leading-7">{b.takeaway}</p>
             </CardContent>
           </Card>
+
+          {magnet ? <LeadMagnetCard magnet={magnet} /> : null}
 
           <section className="mt-10">
             <h2 className="text-lg font-semibold">Sources</h2>
