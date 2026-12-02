@@ -29,6 +29,7 @@ export const breakdowns: Breakdown[] = [
     title: "Warren Buffett (1930–2026): his skill was investing. His secret was time.",
     company: "Berkshire Hathaway",
     date: "2026-12-02",
+    youtubeId: "cDnXBp3hhJY",
     dek: "Warren Buffett died on December 1, 2026, at 96. The most useful number from his life is not his fortune. It is how long he kept compounding it.",
     keyNumbers: [
       { label: "His first stock, at age 11 (1942)", value: "$114.75" },
