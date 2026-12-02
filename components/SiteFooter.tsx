@@ -59,7 +59,10 @@ export default function SiteFooter() {
 
         <div className="flex flex-col gap-3 text-xs text-white/35 md:flex-row md:items-center md:justify-between">
           <p>No hype. No signals. No financial theatre.</p>
-          <p>For education only, not personal financial advice.</p>
+          <p>
+            For education only, not personal financial advice. ·{" "}
+            <Link href="/privacy" className="underline-offset-4 hover:text-white hover:underline">Privacy</Link>
+          </p>
         </div>
       </div>
     </footer>

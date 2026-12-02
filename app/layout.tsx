@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { CurrencyProvider } from "@/components/CurrencyProvider";
 import JsonLd, { SITE_URL } from "@/components/JsonLd";
+import Analytics from "@/components/Analytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://wealthinwhisper.com"),
@@ -64,6 +65,7 @@ export default function RootLayout({
           ]}
         />
         <CurrencyProvider>{children}</CurrencyProvider>
+        <Analytics />
       </body>
     </html>
   );

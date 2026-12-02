@@ -20,5 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/whispers", 0.7),
     ...whispers.map((w) => page(`/whispers/${w.slug}`, 0.6)),
     page("/about", 0.4),
+    page("/privacy", 0.2),
   ];
 }
